@@ -1,0 +1,200 @@
+[
+  {
+    "id": "tesla_model_s",
+    "brand": "Tesla",
+    "model": "Model S Plaid",
+    "category": "Electric",
+    "images": [
+      "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 14999.00,
+    "rating": 4.9,
+    "reviewsCount": 128,
+    "transmission": "Automatic",
+    "fuel": "Electric",
+    "seats": 5,
+    "description": "Experience the future of driving with the Tesla Model S Plaid. Boasting 1,020 horsepower and a 0-60 mph time of just 1.99 seconds, this luxury electric sedan delivers peak performance without compromising on comfort or range.",
+    "features": [
+      "Autopilot",
+      "Tri-Motor AWD",
+      "17-inch Cinematic Display",
+      "Wireless Charging",
+      "Premium Audio System",
+      "HEPA Air Filtration"
+    ],
+    "specifications": {
+      "Range": "396 miles",
+      "Top Speed": "200 mph",
+      "Peak Power": "1,020 hp",
+      "0-60 mph": "1.99s"
+    },
+    "isAvailable": true
+  },
+  {
+    "id": "porsche_911",
+    "brand": "Porsche",
+    "model": "911 Carrera S",
+    "category": "Sports",
+    "images": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1611245801314-e0e5dbf22291?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 24999.00,
+    "rating": 4.95,
+    "reviewsCount": 94,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "seats": 4,
+    "description": "The Porsche 911 Carrera S is the benchmark for sports cars. Featuring a twin-turbocharged flat-six engine and the legendary PDK transmission, it offers unmatched handling precision and an exhilarating driving dynamic.",
+    "features": [
+      "PDK Transmission",
+      "Sport Chrono Package",
+      "PASM Sport Suspension",
+      "Bose Surround Sound",
+      "Apple CarPlay",
+      "Active Aerodynamics"
+    ],
+    "specifications": {
+      "Engine": "3.0L Twin-Turbo H6",
+      "Power": "443 hp",
+      "0-60 mph": "3.3s",
+      "Top Speed": "191 mph"
+    },
+    "isAvailable": true
+  },
+  {
+    "id": "range_rover_sport",
+    "brand": "Range Rover",
+    "model": "Sport HSE",
+    "category": "SUV",
+    "images": [
+      "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf0a3?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 19999.00,
+    "rating": 4.85,
+    "reviewsCount": 85,
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "seats": 5,
+    "description": "Commanding road presence meets luxury refinement in the Range Rover Sport. With an advanced air suspension system, premium leather seats, and all-terrain capabilities, it is perfect for long road trips and scenic routes.",
+    "features": [
+      "Terrain Response 2",
+      "Electronic Air Suspension",
+      "Panoramas Sliding Roof",
+      "Meridian 3D Sound",
+      "3D Surround Camera",
+      "Ventilated Seats"
+    ],
+    "specifications": {
+      "Engine": "3.0L Turbo Diesel",
+      "Power": "350 hp",
+      "Drive Train": "AWD",
+      "Max Cargo": "65.3 cu ft"
+    },
+    "isAvailable": true
+  },
+  {
+    "id": "audi_etron_gt",
+    "brand": "Audi",
+    "model": "e-tron GT",
+    "category": "Electric",
+    "images": [
+      "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1617788138981-8eb0c9603f90?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 16999.00,
+    "rating": 4.88,
+    "reviewsCount": 64,
+    "transmission": "Automatic",
+    "fuel": "Electric",
+    "seats": 5,
+    "description": "The Audi e-tron GT is a masterpiece of electric mobility. Combining breathtaking gran turismo proportions with a progressive digital interior and zero-emissions quattro drive, it provides a quiet and fast luxury journey.",
+    "features": [
+      "Electric Quattro AWD",
+      "Bang & Olufsen 3D Sound",
+      "Audi Virtual Cockpit",
+      "Matrix LED Headlights",
+      "Adaptive Air Suspension",
+      "Panoramic Glass Roof"
+    ],
+    "specifications": {
+      "Range": "238 miles",
+      "0-60 mph": "3.9s",
+      "Charging (5-80%)": "22.5 min",
+      "Top Speed": "152 mph"
+    },
+    "isAvailable": true
+  },
+  {
+    "id": "mustang_gt",
+    "brand": "Ford",
+    "model": "Mustang GT",
+    "category": "Sports",
+    "images": [
+      "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1612462274051-fc66183b1515?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 12999.00,
+    "rating": 4.82,
+    "reviewsCount": 112,
+    "transmission": "Manual",
+    "fuel": "Petrol",
+    "seats": 4,
+    "description": "Unleash raw muscle power with the iconic Ford Mustang GT. Powered by a roaring 5.0L Coyote V8 engine and a classic 6-speed manual gearbox, this pony car delivers an authentic and loud driving experience that enthusiasts love.",
+    "features": [
+      "5.0L Coyote V8",
+      "6-Speed Manual with Rev Matching",
+      "Active Valve Performance Exhaust",
+      "Line-Lock Track Apps",
+      "Brembo Brakes",
+      "SYNC 3 Infotainment"
+    ],
+    "specifications": {
+      "Engine": "5.0L V8",
+      "Power": "460 hp",
+      "0-60 mph": "4.2s",
+      "Torque": "420 lb-ft"
+    },
+    "isAvailable": true
+  },
+  {
+    "id": "mercedes_g63",
+    "brand": "Mercedes-Benz",
+    "model": "AMG G 63",
+    "category": "Luxury",
+    "images": [
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1520050206274-a1ae446cb3cc?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=800&auto=format&fit=crop"
+    ],
+    "pricePerDay": 29999.00,
+    "rating": 4.97,
+    "reviewsCount": 77,
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "seats": 5,
+    "description": "The Mercedes-AMG G 63 is the ultimate luxury off-roader. It combines a handcrafted 577-hp twin-turbo V8 engine, triple locking differentials, and an opulent Nappa leather interior to form an absolute titan of status and power.",
+    "features": [
+      "Handcrafted V8 Biturbo",
+      "AMG RIDE CONTROL",
+      "Triple Locking Differentials",
+      "Burmester Surround Sound",
+      "Massage Seats",
+      "AMG Performance Exhaust"
+    ],
+    "specifications": {
+      "Engine": "4.0L Twin-Turbo V8",
+      "Power": "577 hp",
+      "0-60 mph": "4.5s",
+      "Top Speed": "137 mph"
+    },
+    "isAvailable": true
+  }
+]
