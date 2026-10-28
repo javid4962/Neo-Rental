@@ -1,4 +1,4 @@
-# Neo Rental - Luxury Offline-First Car Rental Application
+# Neo Rental - Luxury Offline-First Car Rental Application 
 
 An offline-first, high-fidelity luxury car rental mobile application built in Flutter. This application provides a premium user interface with a custom midnight styling, fluid transitions, and a complete checkout and loyalty transaction flow operating without external network requirements.
 
